@@ -7,3 +7,4 @@ Stuff I've learned making games, sorted into drawers so I can grab it again late
 
 ## Terrain and physics
 - [Loose dirt that slumps into a heap](terrain-and-physics/loose-dirt-settling.md)
+- [Stop fast stuff from flying through walls](terrain-and-physics/fast-things-through-walls.md)
