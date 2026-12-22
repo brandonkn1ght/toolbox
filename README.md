@@ -1,6 +1,6 @@
 # toolbox
 
-Things I learned making games, sorted into drawers so I can grab them again. Each note stands on its own: what it is, the math or the steps, and a snippet.
+Stuff I've learned making games, sorted into drawers so I can grab it again later. Each note works on its own.
 
 ## Guns and ballistics
 - [Bullet drop over short range](guns-and-ballistics/bullet-drop.md)

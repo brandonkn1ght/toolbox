@@ -1,20 +1,20 @@
 # Bullet drop over short range
 
-Gravity pulls a bullet down the whole time it flies, so drop depends only on flight time.
+A bullet starts falling the second it leaves the barrel. So how far it drops only depends on how long it's in the air.
 
     time = distance / speed
     drop = 0.5 * g * time^2        g = 32.17 ft/s^2
 
-Ignores air drag and sight height, which is fine inside ~200 yd for a game.
+This skips air drag and sight height. Inside about 200 yd that's close enough for a game.
 
-## Numbers (bore line, no zeroing)
+## Numbers (straight off the barrel, no sight zeroing)
 
 | Bullet speed | 55 yd | 100 yd | 200 yd |
 |---|---|---|---|
 | 1,300 ft/s (pistol-ish) | 3.1 in | 10.3 in | 41 in |
 | 3,000 ft/s (5.56 rifle) | 0.6 in | 1.9 in | 7.7 in |
 
-Takeaway: a fast rifle barely drops at game ranges. If drop should matter, slow the bullet down.
+Basically a real rifle round barely drops at game distances. If you want drop to matter, slow the bullet down.
 
 ## Code
 
