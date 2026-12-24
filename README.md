@@ -11,3 +11,6 @@ Stuff I've learned making games, sorted into drawers so I can grab it again late
 
 ## Animation and movement
 - [Run steps that look real](animation-and-movement/run-steps-that-look-real.md)
+
+## Camera and view
+- [Why the gun looks tiny](camera-and-view/why-the-gun-looks-tiny.md)
