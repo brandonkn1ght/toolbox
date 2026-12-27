@@ -4,6 +4,7 @@ Stuff I've learned making games, sorted into drawers so I can grab it again late
 
 ## Guns and ballistics
 - [Bullet drop over short range](guns-and-ballistics/bullet-drop.md)
+- [Leading a runner](guns-and-ballistics/leading-a-runner.md)
 
 ## Terrain and physics
 - [Loose dirt that slumps into a heap](terrain-and-physics/loose-dirt-settling.md)
