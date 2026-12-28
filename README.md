@@ -16,6 +16,7 @@ Stuff I've learned making games, sorted into drawers so I can grab it again late
 
 ## Camera and view
 - [Why the gun looks tiny](camera-and-view/why-the-gun-looks-tiny.md)
+- [Scope zoom that feels even](camera-and-view/scope-zoom-that-feels-even.md)
 
 ## Frame rate
 - [The freeze the first time something shows up](frame-rate/first-time-freezes.md)
